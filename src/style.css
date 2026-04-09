@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply h-full min-h-0 antialiased text-slate-100 bg-surface-950 overflow-x-hidden;
+  }
+
+  body {
+    @apply min-h-0 h-full max-w-[100vw] overflow-x-hidden bg-surface-950;
+    background-image: radial-gradient(
+        ellipse 120% 80% at 50% -20%,
+        rgba(34, 211, 238, 0.15),
+        transparent
+      ),
+      radial-gradient(
+        ellipse 80% 50% at 100% 0%,
+        rgba(167, 139, 250, 0.12),
+        transparent
+      );
+  }
+
+  #app {
+    @apply flex h-full min-h-0 flex-col;
+  }
+
+  ::selection {
+    @apply bg-cyan-500/30 text-white;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}

@@ -1,0 +1,24 @@
+Bundled preset assets and license notes.
+
+street-vi.jpg
+  Hanoi skyline at night (Vietnam). Photographer: Giang Nguyen.
+  https://unsplash.com/photos/Pem-EwQYeD4
+
+street-en.jpg
+  London skyline (daytime). Photographer: Benjamin Davies.
+  https://unsplash.com/photos/Oja2ty_9ZLM
+
+night.jpg
+  User-provided image (Vietnamese locale rainy-night lights).
+
+night-en.jpg
+  Rainy city street at night (English locale). Photographer: Marc Kleen.
+  https://unsplash.com/photos/w-mji2Ne9tQ
+
+gallery.jpg
+  "Wide River Landscape" (c.1648), Philips Koninck, via The Met / Wikimedia Commons.
+  Wikimedia file: https://commons.wikimedia.org/wiki/File:Wide_River_Landscape_MET_DP146493.jpg
+  Direct file: https://upload.wikimedia.org/wikipedia/commons/4/40/Wide_River_Landscape_MET_DP146493.jpg
+  License: CC0 1.0 (Public Domain Dedication) — commercial use allowed without permission.
+
+Replace files under new filenames only if you also update src/simulation/sceneTextures.ts.

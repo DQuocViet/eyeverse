@@ -1,0 +1,123 @@
+{
+  "app": {
+    "name": "Eyeverse",
+    "tagline": "Mô phỏng tật khúc xạ - cận thị, viễn thị, loạn thị"
+  },
+  "simulator": {
+    "entry": {
+      "intro": "Chọn cận, viễn hoặc loạn thị, điều chỉnh mức độ, đổi cảnh có sẵn hoặc dùng văn bản và ảnh của bạn — bật so sánh để đặt cạnh thị lực “chuẩn”. Công cụ cho giáo dục và trải nghiệm, không thay thế khám mắt."
+    },
+    "disclaimer": {
+      "full": "Đây là công cụ mô phỏng cho mục đích giáo dục và trải nghiệm. Không chẩn đoán, không đo thị lực, không thay thế khám mắt. Nếu có triệu chứng, hãy gặp chuyên gia nhãn khoa."
+    },
+    "description": {
+      "myopia": "Cận thị (cận thị khúc xạ): thường liên quan đến nhãn cầu dài hơn mức “chuẩn” hoặc giác mạc cong mạnh, khiến hình ảnh từ xa hội tụ trước võng mạc — vì vậy nhìn xa thường mờ hơn, còn nhìn gần thường rõ hơn (tùy độ và tuổi). Đây là dạng sai refractive phổ biến nhất, đang có xu hướng gia tăng trên toàn cầu theo các báo cáo y tế công cộng. Kính, kính áp tròng hoặc phẫu thuật khúc xạ phải dựa trên đo khúc xạ và khám mắt. Mô phỏng chỉ minh họa cảm giác mờ xa trong giáo dục, không phản ánh đúng số đo của từng người.",
+      "hyperopia": "Viễn thị (viễn thị khúc xạ): mắt thường ngắn hơn mức “chuẩn” hoặc giác mạc phẳng hơn, nên khi không điều tiết đủ, ánh sáng có xu hướng hội tụ sau võng mạc. Người lớn thường thấy đọc gần, màn hình hoặc công việc cận khó tập trung hơn, dễ mỏi mắt; tầm xa có thể chấp nhận được hơn tùy độ và khả năng điều tiết (trẻ em thường bù trừ tốt hơn). Điều chỉnh cần đo và tư vấn chuyên môn. Mô phỏng gần với mô tả giáo dục phổ biến (ví dụ các tài liệu hướng dẫn của AAO/NEI), không thay thế khám mắt.",
+      "astigmatism": "Loạn thị: giác mạc hoặc thủy tinh thể không có độ cong đều (thường ví như bề mặt “quả bóng bầu dục” hơn là hình cầu), nên ánh sáng tạo nhiều tiêu điểm thay vì một điểm rõ. Hệ quả thường là mờ, méo, bóng đôi nhẹ hoặc chói — đặc biệt rõ ở cạnh chữ, biển báo và ánh đèn ban đêm; có thể đi kèm cận hoặc viễn. Điều chỉnh thường dùng kính trụ hoặc kính áp tròng toric sau khi đo. Mô phỏng nhấn mạnh méo hướng và quầng sáng để học, không mô tả đầy đủ mọi biến thể lâm sàng."
+    },
+    "condition": {
+      "label": "Tình trạng",
+      "infoAria": "Mô tả giáo dục về tình trạng này"
+    },
+    "severity": {
+      "label": "Mức độ",
+      "diopter": "Độ",
+      "valueAria": "{percent}% ({diopter}), {level}"
+    },
+    "scene": {
+      "label": "Bối cảnh"
+    },
+    "compare": {
+      "label": "So sánh với thị lực chuẩn",
+      "hint": "",
+      "dividerAria": "Vị trí chia màn hình so sánh — kéo để điều chỉnh phần mô phỏng và phần thị lực chuẩn."
+    },
+    "actions": {
+      "share": "Sao chép liên kết",
+      "shareDone": "Đã sao chép",
+      "export": "Lưu ảnh"
+    },
+    "presets": {
+      "label": "Chọn nhanh"
+    },
+    "panel": {
+      "title": "Điều khiển",
+      "adjust": "Tinh chỉnh"
+    },
+    "footer": {
+      "moreInfo": "Giới thiệu & lưu ý"
+    },
+    "contentSource": {
+      "label": "Nguồn nội dung",
+      "preset": "Mẫu",
+      "customText": "Văn bản",
+      "customImage": "Hình ảnh"
+    },
+    "customText": {
+      "label": "Nội dung của bạn",
+      "placeholder": "Nhập đoạn văn để xem trên thẻ đọc. Ví dụ: đoạn báo, slide, hoặc ghi chú cá nhân.",
+      "textSize": "Cỡ chữ",
+      "hint": "",
+      "canvasPlaceholder": "Chưa có văn bản.\nNhập hoặc dán nội dung ở khung bên trái — văn sẽ hiển thị tại đây."
+    },
+    "customImage": {
+      "label": "Ảnh của bạn",
+      "dropHint": "Kéo thả ảnh vào đây hoặc bấm chọn",
+      "pickFile": "Chọn tệp",
+      "remove": "Gỡ ảnh",
+      "formats": "JPG, PNG hoặc WebP — tối đa 8 MB.",
+      "canvasPlaceholder": "Chưa có ảnh.\nChọn JPG hoặc PNG ở cột bên trái — ảnh sẽ hiển thị tại đây.",
+      "error": {
+        "type": "Chỉ chấp nhận JPG, PNG hoặc WebP.",
+        "size": "Ảnh quá lớn (tối đa 8 MB)."
+      }
+    },
+    "presetScenes": {
+      "reading": {
+        "title": "Tiêu đề lớn dễ đọc hơn",
+        "body": "Đây là đoạn văn bình thường để bạn quan sát sự thay đổi khi tăng mức độ.",
+        "small": "Dòng chữ nhỏ hơn sẽ bắt đầu khó nhìn rõ hơn.",
+        "tiny": "chữ rất nhỏ: thường là phần khó đọc nhất"
+      },
+      "street": {
+        "distanceLabel": "TRUNG TÂM · 2 km",
+        "caption": "Đường chân trời thành phố — quan sát chi tiết xa, cạnh tòa nhà và độ tương phản."
+      },
+      "night": {
+        "caption": "Đêm mưa, mặt đường ướt phản chiếu đèn — halo và chói lộ rõ."
+      },
+      "gallery": {
+        "title": "Tranh nghệ thuật",
+        "caption": "Nét cọ, vùng sáng tối và chi tiết xa gần — phù hợp quan sát mờ, méo và chói."
+      }
+    }
+  },
+  "conditions": {
+    "myopia": "Cận thị",
+    "hyperopia": "Viễn thị",
+    "astigmatism": "Loạn thị"
+  },
+  "scenes": {
+    "reading": "Cảnh đọc",
+    "street": "Đường chân trời / xa",
+    "night": "Đêm mưa & đèn",
+    "gallery": "Tranh nghệ thuật"
+  },
+  "presets": {
+    "mild": "Nhẹ",
+    "moderate": "Vừa",
+    "severe": "Nặng"
+  },
+  "common": {
+    "language": "Ngôn ngữ",
+    "loading": "Đang tải…",
+    "error": "Đã xảy ra lỗi",
+    "retry": "Thử lại"
+  },
+  "errors": {
+    "webgl": "Trình duyệt không hỗ trợ WebGL đầy đủ.",
+    "presetSave": "Không lưu được preset. Kiểm tra kết nối.",
+    "presetLoad": "Không tải được preset.",
+    "shareInvalid": "Liên kết chia sẻ không hợp lệ."
+  }
+}

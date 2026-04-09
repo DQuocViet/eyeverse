@@ -1,0 +1,123 @@
+{
+  "app": {
+    "name": "Eyeverse",
+    "tagline": "Vision simulation — myopia, hyperopia & astigmatism"
+  },
+  "simulator": {
+    "entry": {
+      "intro": "Pick myopia, hyperopia, or astigmatism, adjust strength, use preset scenes or your own text and image — enable compare to see unprocessed vision side by side. For education and demos only; not a substitute for an eye exam."
+    },
+    "disclaimer": {
+      "full": "This is a simulation for education and interactive experience. It does not diagnose conditions, measure acuity, or replace an eye exam. See an eye care professional if you have symptoms."
+    },
+    "description": {
+      "myopia": "Myopia (nearsightedness): the eye is often longer than typical or the cornea bends light too strongly, so images from distance focus in front of the retina—distant objects look blurry while near objects often look clearer (depending on degree and age). It is the most common refractive error and its prevalence is rising globally in public-health reporting. Glasses, contact lenses, or refractive surgery require professional refraction and an eye exam. This simulation only illustrates distance blur for education; it does not represent anyone’s actual prescription.",
+      "hyperopia": "Hyperopia (farsightedness): the eye is often shorter than typical or the cornea is relatively flat, so without enough focusing (accommodation), light tends to focus behind the retina. Adults commonly notice more strain or blur for near work (reading, screens); distance may be relatively clearer depending on degree and how well the eye can focus (children often compensate more). Management requires measurement and professional advice. The demo follows common patient-education wording (e.g., AAO/NEI-style overviews); it is not a substitute for an exam.",
+      "astigmatism": "Astigmatism: the cornea or lens is not evenly curved (often described as more “football-shaped” than round), producing multiple focal points instead of one sharp focus. People may notice blur, distortion, ghosting, or glare—especially on letter edges, signs, and night lights—and it can occur with myopia or hyperopia. Correction often uses cylinder (toric) glasses or contacts after proper testing. The simulation emphasizes directional blur and halos for learning; real-world optics vary by individual."
+    },
+    "condition": {
+      "label": "Condition",
+      "infoAria": "Educational description of this condition"
+    },
+    "severity": {
+      "label": "Severity",
+      "diopter": "Diopter",
+      "valueAria": "{percent}% ({diopter}), {level}"
+    },
+    "scene": {
+      "label": "Scene"
+    },
+    "compare": {
+      "label": "Compare to normal vision",
+      "hint": "Drag the cyan handle on the preview to move the split. The left side shows unprocessed vision.",
+      "dividerAria": "Comparison split — drag to adjust how much of the view shows the simulation versus normal vision."
+    },
+    "actions": {
+      "share": "Copy link",
+      "shareDone": "Link copied",
+      "export": "Save image"
+    },
+    "presets": {
+      "label": "Quick presets"
+    },
+    "panel": {
+      "title": "Controls",
+      "adjust": "Adjust"
+    },
+    "footer": {
+      "moreInfo": "About & disclaimer"
+    },
+    "contentSource": {
+      "label": "Content source",
+      "preset": "Preset scenes",
+      "customText": "Custom text",
+      "customImage": "Custom image"
+    },
+    "customText": {
+      "label": "Your text",
+      "placeholder": "Type Vietnamese or English text to preview on a reading card. Examples: a news snippet, slide copy, or personal notes.",
+      "textSize": "Text size",
+      "hint": "Text is rendered onto a reading card, then processed by the same effect pipeline as preset scenes.",
+      "canvasPlaceholder": "No text yet.\nType or paste content in the left panel — your text will appear here."
+    },
+    "customImage": {
+      "label": "Your image",
+      "dropHint": "Drag and drop an image here, or click to browse",
+      "pickFile": "Choose file",
+      "remove": "Remove image",
+      "formats": "JPG, PNG, or WebP — up to 8 MB.",
+      "canvasPlaceholder": "No image yet.\nChoose JPG or PNG in the left column — the image will appear here.",
+      "error": {
+        "type": "Only JPG, PNG, or WebP is allowed.",
+        "size": "Image is too large (max 8 MB)."
+      }
+    },
+    "presetScenes": {
+      "reading": {
+        "title": "Large titles are easier to read",
+        "body": "This is normal text for observing how clarity changes with intensity.",
+        "small": "Smaller text becomes harder to see.",
+        "tiny": "tiny text: usually the hardest to read"
+      },
+      "street": {
+        "distanceLabel": "CENTRAL · 2 km",
+        "caption": "City skyline at distance — inspect far detail, building edges, and contrast."
+      },
+      "night": {
+        "caption": "Rainy night: wet pavement reflecting lights — halos and glare pop."
+      },
+      "gallery": {
+        "title": "Art painting",
+        "caption": "Brush strokes, tonal contrast, and fine distant details for blur/distortion perception."
+      }
+    }
+  },
+  "conditions": {
+    "myopia": "Myopia",
+    "hyperopia": "Hyperopia",
+    "astigmatism": "Astigmatism"
+  },
+  "scenes": {
+    "reading": "Reading",
+    "street": "Skyline / distance",
+    "night": "Rain & lights",
+    "gallery": "Art painting"
+  },
+  "presets": {
+    "mild": "Mild",
+    "moderate": "Moderate",
+    "severe": "Severe"
+  },
+  "common": {
+    "language": "Language",
+    "loading": "Loading…",
+    "error": "Something went wrong",
+    "retry": "Retry"
+  },
+  "errors": {
+    "webgl": "Your browser does not fully support WebGL.",
+    "presetSave": "Could not save preset. Check your connection.",
+    "presetLoad": "Could not load preset.",
+    "shareInvalid": "This share link is invalid."
+  }
+}
